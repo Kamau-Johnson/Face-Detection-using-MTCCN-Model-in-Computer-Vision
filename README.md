@@ -1,4 +1,4 @@
-## 4.3 Face Detection
+## Face Detection
 <p float="center">
     <img src="Face1.png" width="30%" />
     <img src="Face2.png" width="35%" /> 
